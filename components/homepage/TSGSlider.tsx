@@ -16,6 +16,7 @@ import {
   understandingNewTaxLawsPost,
   aiPoweredTaxWorkflowsPost,
   scalingTaxFirmPost,
+  marketTaxBusinessPost,
 } from "@/components/static-blogs/blogs-metadata";
 
 import "swiper/css";
@@ -110,6 +111,11 @@ export default function BlogSliderSection() {
             id: scalingTaxFirmPost.id,
             image: scalingTaxFirmPost.featuredImage.image.url,
           },
+          {
+            ...marketTaxBusinessPost,
+            id: marketTaxBusinessPost.id,
+            image: marketTaxBusinessPost.featuredImage.image.url,
+          },
         ];
 
         const combined = [
@@ -125,7 +131,8 @@ export default function BlogSliderSection() {
               blog.slug !== clientOnboardingSystemsPost.slug &&
               blog.slug !== understandingNewTaxLawsPost.slug &&
               blog.slug !== aiPoweredTaxWorkflowsPost.slug &&
-              blog.slug !== scalingTaxFirmPost.slug
+              blog.slug !== scalingTaxFirmPost.slug &&
+              blog.slug !== marketTaxBusinessPost.slug
           ),
         ];
         combined.sort((a: any, b: any) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
@@ -181,6 +188,11 @@ export default function BlogSliderSection() {
             ...scalingTaxFirmPost,
             id: scalingTaxFirmPost.id,
             image: scalingTaxFirmPost.featuredImage.image.url,
+          },
+          {
+            ...marketTaxBusinessPost,
+            id: marketTaxBusinessPost.id,
+            image: marketTaxBusinessPost.featuredImage.image.url,
           },
         ];
         fallback.sort((a: any, b: any) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());

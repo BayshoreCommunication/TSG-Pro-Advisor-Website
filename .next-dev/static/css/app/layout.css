@@ -1268,6 +1268,9 @@ video {
 .mt-\[500px\] {
   margin-top: 500px;
 }
+.mt-2\.5 {
+  margin-top: 0.625rem;
+}
 .box-border {
   box-sizing: border-box;
 }
@@ -2397,6 +2400,9 @@ video {
 .border-white\/15 {
   border-color: rgb(255 255 255 / 0.15);
 }
+.border-\[\#F26422\]\/25 {
+  border-color: rgb(242 100 34 / 0.25);
+}
 .border-x-transparent {
   border-left-color: transparent;
   border-right-color: transparent;
@@ -3022,6 +3028,9 @@ video {
 .text-center {
   text-align: center;
 }
+.text-justify {
+  text-align: justify;
+}
 .text-start {
   text-align: start;
 }
@@ -3070,6 +3079,15 @@ video {
 .text-\[10px\] {
   font-size: 10px;
 }
+.text-\[11\.5px\] {
+  font-size: 11.5px;
+}
+.text-\[12px\] {
+  font-size: 12px;
+}
+.text-\[13px\] {
+  font-size: 13px;
+}
 .text-\[17px\] {
   font-size: 17px;
 }
@@ -3109,14 +3127,8 @@ video {
   font-size: 0.75rem;
   line-height: 1rem;
 }
-.text-\[11\.5px\] {
-  font-size: 11.5px;
-}
-.text-\[12px\] {
-  font-size: 12px;
-}
-.text-\[13px\] {
-  font-size: 13px;
+.text-\[16px\] {
+  font-size: 16px;
 }
 .font-bold {
   font-weight: 700;
@@ -3359,6 +3371,10 @@ video {
 .text-yellow-400 {
   --tw-text-opacity: 1;
   color: rgb(250 204 21 / var(--tw-text-opacity));
+}
+.text-\[\#131B2A\] {
+  --tw-text-opacity: 1;
+  color: rgb(19 27 42 / var(--tw-text-opacity));
 }
 .underline {
   text-decoration-line: underline;
@@ -7026,14 +7042,14 @@ video {
     line-height: 1.5rem;
   }
 
-  .sm\:text-sm {
-    font-size: 0.875rem;
-    line-height: 1.25rem;
-  }
-
   .sm\:text-lg {
     font-size: 1.125rem;
     line-height: 1.75rem;
+  }
+
+  .sm\:text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
   }
 
   .sm\:\[--scale-enter\:100\%\] {

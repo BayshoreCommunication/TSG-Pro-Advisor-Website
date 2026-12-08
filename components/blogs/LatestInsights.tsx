@@ -14,6 +14,7 @@ import {
   understandingNewTaxLawsPost,
   aiPoweredTaxWorkflowsPost,
   scalingTaxFirmPost,
+  marketTaxBusinessPost,
 } from "@/components/static-blogs/blogs-metadata";
 
 export default function LatestInsights({ blogPost }: { blogPost: any }) {
@@ -29,6 +30,7 @@ export default function LatestInsights({ blogPost }: { blogPost: any }) {
       understandingNewTaxLawsPost,
       aiPoweredTaxWorkflowsPost,
       scalingTaxFirmPost,
+      marketTaxBusinessPost,
       ...(blogPost?.data || []).filter(
         (p: any) =>
           p.slug !== reduceBurnoutPost.slug &&
@@ -40,7 +42,8 @@ export default function LatestInsights({ blogPost }: { blogPost: any }) {
           p.slug !== clientOnboardingSystemsPost.slug &&
           p.slug !== understandingNewTaxLawsPost.slug &&
           p.slug !== aiPoweredTaxWorkflowsPost.slug &&
-          p.slug !== scalingTaxFirmPost.slug,
+          p.slug !== scalingTaxFirmPost.slug &&
+          p.slug !== marketTaxBusinessPost.slug,
       ),
     ]
       ?.filter((p: any) => p.published)

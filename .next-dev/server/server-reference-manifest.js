@@ -1,1 +1,1 @@
-self.__RSC_SERVER_MANIFEST="{\n  \"node\": {},\n  \"edge\": {},\n  \"encryptionKey\": \"0x5HSFTYY771cgdwOf1xaSHt1B6wDpW5Yu6G7Z4NM6Y=\"\n}"
+self.__RSC_SERVER_MANIFEST="{\n  \"node\": {},\n  \"edge\": {},\n  \"encryptionKey\": \"Z7FNs/05R8hqi5basGW09pdRdAvye+RJb/SXF0QJgoU=\"\n}"

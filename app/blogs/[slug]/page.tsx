@@ -13,6 +13,7 @@ import ClientOnboardingSystemsThatReduceErrorsAndSaveTime from "@/components/sta
 import UnderstandingNewTaxLawsGuideForProfessionals from "@/components/static-blogs/blogs/understanding-new-tax-laws-guide-for-professionals";
 import HowAiPoweredToolsAreChangingTaxPreparationWorkflows from "@/components/static-blogs/blogs/how-ai-powered-tools-are-changing-tax-preparation-workflows";
 import ScalingYourTaxFirmWithoutSacrificingQualityControl from "@/components/static-blogs/blogs/scaling-your-tax-firm-without-sacrificing-quality-control";
+import HowToMarketATaxPreparationBusinessOnALimitedBudget from "@/components/static-blogs/blogs/how-to-market-a-tax-preparation-business-on-a-limited-budget";
 import {
   nicheTaxPracticePost,
   reduceBurnoutPost,
@@ -24,6 +25,7 @@ import {
   understandingNewTaxLawsPost,
   aiPoweredTaxWorkflowsPost,
   scalingTaxFirmPost,
+  marketTaxBusinessPost,
 } from "@/components/static-blogs/blogs-metadata";
 
 // ---------- Styling ----------
@@ -383,6 +385,42 @@ export async function generateMetadata({
     };
   }
 
+  if (params.slug === marketTaxBusinessPost.slug) {
+    const canonical = `https://www.tsgproadvisor.com/blogs/${marketTaxBusinessPost.slug}`;
+
+    return {
+      title: "Tax Preparation Business Marketing On A Budget",
+      description:
+        "Learn how to market a tax preparation business on a limited budget using local SEO, referrals, social media, and affordable advertising.",
+      alternates: {
+        canonical,
+      },
+      openGraph: {
+        title: "Tax Preparation Business Marketing On A Budget",
+        description:
+          "Learn how to market a tax preparation business on a limited budget using local SEO, referrals, social media, and affordable advertising.",
+        images: [
+          {
+            url: marketTaxBusinessPost.featuredImage.image.url,
+            alt: marketTaxBusinessPost.featuredImage.altText,
+            width: 1200,
+            height: 720,
+          },
+        ],
+        url: canonical,
+        type: "article",
+        siteName: "TSG ProAdvisor",
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: "Tax Preparation Business Marketing On A Budget",
+        description:
+          "Learn how to market a tax preparation business on a limited budget using local SEO, referrals, social media, and affordable advertising.",
+        images: [marketTaxBusinessPost.featuredImage.image.url],
+      },
+    };
+  }
+
   const blogPostData = await GetAllPostData();
 
   const blog = blogPostData?.data?.find(
@@ -431,6 +469,7 @@ export default async function Page({ params }: { params: { slug: string } }) {
     understandingNewTaxLawsPost,
     aiPoweredTaxWorkflowsPost,
     scalingTaxFirmPost,
+    marketTaxBusinessPost,
   ];
   const posts = [...staticPosts, ...(blogPostData?.data || [])];
 
@@ -574,6 +613,21 @@ export default async function Page({ params }: { params: { slug: string } }) {
           bgImage="/images/breadcrumb/breadcrumb-blogs.jpg"
         />
         <ScalingYourTaxFirmWithoutSacrificingQualityControl
+          recentPosts={posts}
+        />
+      </>
+    );
+  }
+
+  if (params.slug === marketTaxBusinessPost.slug) {
+    return (
+      <>
+        <BreadcrumbSection
+          title="Tips, Training, and Updates for 
+      Tax & Accounting Professionals"
+          bgImage="/images/breadcrumb/breadcrumb-blogs.jpg"
+        />
+        <HowToMarketATaxPreparationBusinessOnALimitedBudget
           recentPosts={posts}
         />
       </>

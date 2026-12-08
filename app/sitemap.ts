@@ -11,6 +11,7 @@ import {
   understandingNewTaxLawsPost,
   aiPoweredTaxWorkflowsPost,
   scalingTaxFirmPost,
+  marketTaxBusinessPost,
 } from "@/components/static-blogs/blogs-metadata";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -74,6 +75,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     understandingNewTaxLawsPost,
     aiPoweredTaxWorkflowsPost,
     scalingTaxFirmPost,
+    marketTaxBusinessPost,
   ];
 
   const staticBlogRoutes = staticPosts.map((post) => ({

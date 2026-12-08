@@ -234,3 +234,28 @@ export const scalingTaxFirmPost = {
     },
   },
 };
+
+export const marketTaxBusinessPost = {
+  id: "how-to-market-a-tax-preparation-business-on-a-limited-budget",
+  title: "How To Market A Tax Preparation Business On A Limited Budget",
+  slug: "how-to-market-a-tax-preparation-business-on-a-limited-budget",
+  category: "Tax Practice Marketing",
+  createdAt: "2026-12-08T00:00:00.000Z",
+  updatedAt: "2026-12-08T00:00:00.000Z",
+  published: true,
+  excerpt:
+    "Learn how to market a tax preparation business on a limited budget using local SEO, referrals, social media, and affordable advertising.",
+  desc: "Learn practical, cost-effective marketing strategies to grow your tax preparation business on a limited budget, attract local clients, and maximize ROI.",
+  featuredImage: {
+    altText:
+      "Laptop displaying a megaphone and growth chart beside tax law books, financial charts, a calculator, and a mug on an office desk.",
+    title: "How to Market a Tax Preparation Business on a Limited Budget",
+    description:
+      "Learn practical, cost-effective marketing strategies to grow your tax preparation business on a limited budget, attract local clients, and maximize ROI.",
+    caption:
+      "Discover proven low-cost marketing tactics to attract clients and grow your tax preparation firm without overspending.",
+    image: {
+      url: "/images/static-blogs/how-to-market-a-tax-preparation-business-on-a-limited-budget.webp",
+    },
+  },
+};
