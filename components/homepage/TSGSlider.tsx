@@ -131,8 +131,9 @@ export default function BlogSliderSection() {
               blog.slug !== clientOnboardingSystemsPost.slug &&
               blog.slug !== understandingNewTaxLawsPost.slug &&
               blog.slug !== aiPoweredTaxWorkflowsPost.slug &&
+              blog.slug !== scalingTaxFirmPost.slug
               blog.slug !== scalingTaxFirmPost.slug &&
-              blog.slug !== marketTaxBusinessPost.slug
+            blog.slug !== marketTaxBusinessPost.slug
           ),
         ];
         combined.sort((a: any, b: any) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
@@ -264,13 +265,13 @@ export default function BlogSliderSection() {
                 <div className="relative w-full">
                   <div className="overflow-hidden group">
                     <Image
-                    src={blog.image!}
-                    alt={blog.title}
-                    width={1000}
+                      src={blog.image!}
+                      alt={blog.title}
+                      width={1000}
 
-                    height={800}
-                    className="w-full h-auto object-cover object-top transform transition-all duration-300 ease-in-out group-hover:scale-110"
-                  />
+                      height={800}
+                      className="w-full h-auto object-cover object-top transform transition-all duration-300 ease-in-out group-hover:scale-110"
+                    />
                   </div>
                 </div>
                 <div className="p-6 flex flex-col flex-grow">
